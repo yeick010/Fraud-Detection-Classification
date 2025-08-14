@@ -44,4 +44,4 @@ From a business perspective, this is a highly valuable outcome. It provides the 
 * **Matplotlib & Seaborn:** For data visualization.
 * **Scikit-learn:** For preprocessing, model training (Logistic Regression, Random Forest), and evaluation.
 ----
-➡️ **[Esplora i dettagli del progetto](https://github.com/yeick010/Fraud-Detection-Classification/blob/main/Fraud_Detection.ipynb)**
+➡️ **[Explore the details of the project](https://github.com/yeick010/Fraud-Detection-Classification/blob/main/Fraud_Detection.ipynb)**
